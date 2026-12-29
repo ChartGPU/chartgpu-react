@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, type CSSProperties, type ReactElement } from 'react';
 import type { ChartGPUOptions, ChartGPUInstance } from '@chartgpu/chartgpu';
-import { ChartGPU } from './ChartGPU';
+import { ChartGPU } from './ChartGPU.js';
 
 const DEFAULT_STYLE: CSSProperties = {
   position: 'relative',

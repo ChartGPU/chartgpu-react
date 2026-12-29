@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type RefObject } from 'react';
 import { ChartGPU as ChartGPULib } from '@chartgpu/chartgpu';
 import type { ChartGPUCreateContext, ChartGPUOptions } from '@chartgpu/chartgpu';
-import type { ChartInstance } from './types';
-import { debounce } from './utils';
+import type { ChartInstance } from './types.js';
+import { debounce } from './utils.js';
 
 /**
  * Result object returned by the useChartGPU hook.
