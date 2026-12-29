@@ -12,9 +12,9 @@ import type {
   ChartInstance,
   ClickParams,
   MouseOverParams,
-} from './types';
+} from './types.js';
 import type { ChartGPUOptions, ChartGPUZoomRangeChangePayload } from '@chartgpu/chartgpu';
-import { debounce } from './utils';
+import { debounce } from './utils.js';
 
 /**
  * ChartGPU React component.

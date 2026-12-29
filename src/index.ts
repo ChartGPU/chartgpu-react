@@ -5,7 +5,7 @@
  */
 
 // Primary ChartGPU component
-export { ChartGPU } from './ChartGPU';
+export { ChartGPU } from './ChartGPU.js';
 
 // Wrapper types for the ChartGPU component
 export type {
@@ -20,34 +20,34 @@ export type {
   XYArraysData,
   ChartGPUDataAppendPayload,
   ChartGPUAppendDataOptions,
-} from './types';
+} from './types.js';
 
 // useChartGPU hook
-export { useChartGPU } from './useChartGPU';
-export type { UseChartGPUResult } from './useChartGPU';
+export { useChartGPU } from './useChartGPU.js';
+export type { UseChartGPUResult } from './useChartGPU.js';
 
 // Shared GPU context hook (multi-chart dashboards)
-export { useGPUContext } from './useGPUContext';
-export type { UseGPUContextResult } from './useGPUContext';
+export { useGPUContext } from './useGPUContext.js';
+export type { UseGPUContextResult } from './useGPUContext.js';
 
 // Chart sync hook (connectCharts)
-export { useConnectCharts } from './useConnectCharts';
+export { useConnectCharts } from './useConnectCharts.js';
 
 /**
  * @deprecated Use `ChartGPU` instead. `ChartGPUChart` is kept for backward compatibility.
  * Will be removed in a future major version.
  */
-export { ChartGPUChart } from './ChartGPUChart';
+export { ChartGPUChart } from './ChartGPUChart.js';
 
 /**
  * @deprecated Use `ChartGPUProps` instead. `ChartGPUChartProps` is kept for backward compatibility.
  * Will be removed in a future major version.
  */
-export type { ChartGPUChartProps } from './ChartGPUChart';
+export type { ChartGPUChartProps } from './ChartGPUChart.js';
 
 // Re-export chartgpu helpers (avoid colliding with our `ChartGPU` React component)
 export { createChart, connectCharts } from '@chartgpu/chartgpu';
-export { createAnnotationAuthoring } from './createAnnotationAuthoring';
+export { createAnnotationAuthoring } from './createAnnotationAuthoring.js';
 export { createPipelineCache, destroyPipelineCache, getPipelineCacheStats } from '@chartgpu/chartgpu';
 
 // Re-export types from @chartgpu/chartgpu for convenience
